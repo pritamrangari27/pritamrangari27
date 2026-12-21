@@ -1,8 +1,5 @@
 <div align="center">
   <h1>Pritam Rangari</h1>
-<br>
-
----
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
