@@ -1,20 +1,5 @@
 <div align="center">
   <h1>Pritam Rangari</h1>
-  <p><b>Full-Stack Developer &bull; Builder &bull; Problem Solver</b></p>
-
-  <p>
-    <a href="https://pritamrangari.me">
-      <img src="https://img.shields.io/badge/🌐_Portfolio-pritamrangari.me-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0d1117" alt="Portfolio">
-    </a>
-    <a href="https://www.linkedin.com/in/pritamrangari">
-      <img src="https://img.shields.io/badge/💼_LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn">
-    </a>
-    <a href="https://github.com/pritamrangari27">
-      <img src="https://img.shields.io/badge/🐙_GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub">
-    </a>
-  </p>
-</div>
-
 <br>
 
 ---
